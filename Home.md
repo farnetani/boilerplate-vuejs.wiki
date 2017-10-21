@@ -7,7 +7,6 @@ Estou iniciando esse trabalho em: **21.10.2017**.
 Atenciosamente,
 
 **Arlei F. Farnetani Junior**
-
 CEO - Farsoft Systems
 
 <http://www.farsoft.com.br>
