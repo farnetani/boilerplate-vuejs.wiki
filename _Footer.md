@@ -1,0 +1,1 @@
+Copyright (c) Arlei Ferreira Farnetani Junior
