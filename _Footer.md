@@ -1,1 +1,1 @@
-Copyright (c) Arlei Ferreira Farnetani Junior
+Copyright (c) **Arlei Ferreira Farnetani Junior** | CEO - **Farsoft Systems** | http://www.farsoft.com.br
