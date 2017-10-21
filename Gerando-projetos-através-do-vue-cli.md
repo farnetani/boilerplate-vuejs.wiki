@@ -120,7 +120,7 @@ $ vue init browserify browserify
      npm install
      npm run dev
 
-	```
+```
 
 - broserify-simple:
 
