@@ -1,9 +1,6 @@
-
-<p class="tip">**Nota Importante**
+**Nota Importante**
 
 Aqui demonstrarei como fica a estrutura de cada tipo de projeto gerado pelo vue-cli para efeito de curiosidade.
-
-</p>
 
 # webpack
 
