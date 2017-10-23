@@ -21,6 +21,12 @@ npm i -g eslint-plugin-standard
 npm i -g eslint-plugin-node@latest 
 npm i -g eslint-plugin-promise 
 ```
+Ou se preferir (eu prefiro...rs), rode todos numa linha só:
+
+```
+npm i -g eslint-config-standard eslint-plugin-import eslint-plugin-standard eslint-plugin-node@latest  eslint-plugin-promise 
+
+```
 
 Agora é o seguinte, em algumas situações pode ser que o eslint não encontre o padrão standard (um dos mais utilizados), aí o macete é configurar ele através do comando e da escolha das opções abaixo:
 
