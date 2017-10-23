@@ -66,6 +66,42 @@ Ou editar a que já existe com lint e adicionar a palavra --fix antes de --ext e
 
 No sublime eu utilizo um cara chamado Prettify Code que já me ajuda a formatar o código, recomendo a todos!
 
+Segue um exemplo abaixo de um caso prático:
+
+```
+λ npm run lint
+
+> @coreui/vue@1.0.3 lint C:\Web\Producao\Farsoft\CoreUI\CoreUI-Vue\Vue_Starter
+> eslint --ext .js,.vue src test/unit/specs test/e2e/specs
+
+C:\Web\Producao\Farsoft\CoreUI\CoreUI-Vue\Vue_Starter\src\views\pages\Login.vue
+  11:1   error  Expected indentation of 2 spaces but found 4  indent
+  12:1   error  Expected indentation of 4 spaces but found 6  indent
+  12:12  error  Missing space before function parentheses     space-before-function-paren
+  13:1   error  Expected indentation of 6 spaces but found 8  indent
+  14:1   error  Expected indentation of 4 spaces but found 6  indent
+  15:1   error  Expected indentation of 2 spaces but found 4  indent
+
+✖ 6 problems (6 errors, 0 warnings)
+  6 errors, 0 warnings potentially fixable with the `--fix` option.
+
+npm ERR! code ELIFECYCLE
+npm ERR! errno 1
+npm ERR! @coreui/vue@1.0.3 lint: `eslint --ext .js,.vue src test/unit/specs test/e2e/specs`
+npm ERR! Exit status 1
+npm ERR!
+npm ERR! Failed at the @coreui/vue@1.0.3 lint script. npm ERR! This is probably not a problem with npm. There is likely additional logging output above.
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     C:\Users\farnetani\AppData\Roaming\npm-cache\_logs\2017-10-23T15_35_59_391Z-debug.log
+
+C:\Web\Producao\Farsoft\CoreUI\CoreUI-Vue\Vue_Starter (master)
+λ npm run eslint
+
+> @coreui/vue@1.0.3 eslint C:\Web\Producao\Farsoft\CoreUI\CoreUI-Vue\Vue_Starter
+> eslint --fix --ext .js,.vue src test/unit/specs test/e2e/specs
+```
+
 Att.,
 
 Arlei Ferreira Farnetani Junior
