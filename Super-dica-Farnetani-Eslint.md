@@ -14,11 +14,13 @@ node_modules\.bin\eslint --version
 
 Mas prefiro usar ele globalmente e para isso você deve instalar as seguintes dependências:
 
+```
 npm i -g eslint-config-standard
 npm i -g eslint-plugin-import
 npm i -g eslint-plugin-standard
 npm i -g eslint-plugin-node@latest 
 npm i -g eslint-plugin-promise 
+```
 
 Agora é o seguinte, em algumas situações pode ser que o eslint não encontre o padrão standard (um dos mais utilizados), aí o macete é configurar ele através do comando e da escolha das opções abaixo:
 
