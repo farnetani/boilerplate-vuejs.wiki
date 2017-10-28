@@ -2,7 +2,7 @@
 
 - Exemplo visual do notify que implementei:
 
-![Exemplo do notify em funcionamento...](https://imgur.com/GMH614a)
+[Imgur](https://i.imgur.com/GMH614a.jpg)
 
 - Crie uma pasta: plugins ou utils, enfim, como você preferir:
 - Crie um arquivo notify.js com o conteúdo abaixo:
