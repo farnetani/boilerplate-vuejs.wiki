@@ -82,14 +82,17 @@ const intercepResponseError = (error) => {
 }
 
 const tratarErro = (e) => {
-  let _msg = e.status + ' : ' + e.statusText
-  console.log(_msg)
+  if (e === undefined) {
+    console.log('Erro, servidor fora do ar!')
+    msg.error('Servidor fora do ar!')
+  } else {
+    let _msg = e.status + ' : ' + e.statusText
+    console.log(_msg)
 
-  if (e.status === 404) {
-    _msg = 'Usuário ou senha inválidos!!!'
- 
-    // Aqui ele em funcionamento
-    msg.error(_msg, 5000)
+    if (e.status === 404) {
+      _msg = 'Usuário ou senha inválidos!!!'
+      msg.error(_msg, 5000)
+    }
   }
 }
 
