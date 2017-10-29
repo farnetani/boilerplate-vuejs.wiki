@@ -41,6 +41,14 @@ Responda com as opções:
  > Standard
  > JavaScript
 ```
+Será criado o arquivo **.eslintrc.js**
+
+```
+module.exports = {
+  'extends': 'standard'
+}
+```
+
 
 - Feito tudo isso, você poderá executar esse comando (FODÁSTICO) manualmente:
 
