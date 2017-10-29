@@ -113,6 +113,11 @@ C:\Web\Producao\Farsoft\CoreUI\CoreUI-Vue\Vue_Starter (master)
 Outro link
 <https://standardjs.com/readme-esla.html>
 
+```
+Usando Package Control, instale SublimeLinter y SublimeLinter-contrib-standard.
+
+Para formateo automático al guardar, instale StandardFormat.
+```
 
 Att.,
 
