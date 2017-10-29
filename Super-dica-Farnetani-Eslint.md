@@ -110,6 +110,10 @@ C:\Web\Producao\Farsoft\CoreUI\CoreUI-Vue\Vue_Starter (master)
 > eslint --fix --ext .js,.vue src test/unit/specs test/e2e/specs
 ```
 
+Outro link
+<https://standardjs.com/readme-esla.html>
+
+
 Att.,
 
 Arlei Ferreira Farnetani Junior
