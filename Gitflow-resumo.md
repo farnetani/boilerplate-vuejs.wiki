@@ -1,3 +1,9 @@
+# URL
+<https://fjorgemota.com/git-flow-uma-forma-legal-de-organizar-repositorios-git/>
+
+# Start
+git flow init
+
 # Iniciando uma nova feature
 git flow feature start recurso-novo
 
