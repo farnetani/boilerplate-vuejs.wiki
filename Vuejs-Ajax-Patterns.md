@@ -1,0 +1,1 @@
+<http://vuejs-brasil.com.br/vue-js-ajax-patterns/>
