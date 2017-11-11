@@ -1,0 +1,1 @@
+<https://nordicapis.com/10-awesome-tools-and-extensions-for-graphql-apis/>
