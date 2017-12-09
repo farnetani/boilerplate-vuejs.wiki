@@ -1,3 +1,6 @@
+# Software Top 
+<https://www.lucidchart.com/documents/edit/28434e01-e6f1-42a2-b20f-fcb5ab75ae0b#>
+
 <https://codecasts.com.br/series/highcharts-em-componentes-vue-js>
 <https://fjorgemota.com/git-flow-uma-forma-legal-de-organizar-repositorios-git/>
 <https://codecasts.com.br/series/infraestrutura-minimalista>
