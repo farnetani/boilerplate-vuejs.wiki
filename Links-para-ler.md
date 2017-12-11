@@ -1,3 +1,6 @@
+# Sincronizador indicado pelo suporte da wester digital (Maria)
+<https://www.freefilesync.org/>
+
 # Software Top 
 <https://www.lucidchart.com/documents/edit/28434e01-e6f1-42a2-b20f-fcb5ab75ae0b#>
 
