@@ -1,3 +1,5 @@
+<https://el2.convertkit-mail.com/c/d0uoz8l9ps0hkzmgn/dpheh0/aHR0cHM6Ly93d3cueW91dHViZS5jb20vd2F0Y2g_dj1zVnZxbGlwUXV0MA==?>
+
 Opa! O final de semana chegou e para voc=C3=AA que j=C3=A1 estava com
 saudades do nosso resum=C3=A3o da semana, preparamos para voc=C3=AA o nosso
 Super Resum=C3=A3o da Semana. Ap=C3=B3s um per=C3=ADodo muito intenso de mu=
