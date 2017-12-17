@@ -25,3 +25,6 @@ gzip_disable "MSIE [1-6]\.(?!.*SV1)";
 ```
 
 # https://developers.google.com/speed/docs/insights/EnableCompression
+
+# Arquivo default do nginx 
+<https://github.com/farnetani/boilerplate-vuejs/wiki/Arquivo-de-configura%C3%A7%C3%A3o-default-do-nginx---orcamento-interativo>
