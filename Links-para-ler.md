@@ -1,3 +1,6 @@
+# Personal Kanban
+<https://www.mindmeister.com/pt/account/login?product=2&return_to=https%3A%2F%2Fwww.meistertask.com%2Fpt%2Fapp>
+
 # Sincronizador indicado pelo suporte da wester digital (Maria)
 <https://www.freefilesync.org/>
 
