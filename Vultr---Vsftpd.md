@@ -40,7 +40,7 @@ chroot_list_enable=YES
 chroot_list_file=/etc/vsftpd.chroot_list
 local_root=/home/$USER/ftp
 ls_recurse_enable=YES
-# para puxar a config de lรก
+# para puxar a config do local_root de cada usuario
 user_config_dir=/etc/vsftpd_user_conf
 
 userlist_enable=YES
