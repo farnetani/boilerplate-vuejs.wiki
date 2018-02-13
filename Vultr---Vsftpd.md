@@ -15,6 +15,7 @@ https://websiteforstudents.com/setup-vsftpd-ubuntu-17-04-17-10/
 
 3. vi /etc/vsftpd.conf, e deixar conforme abaixo
 
+```
 listen=YES
 anonymous_enable=NO
 write_enable=YES
@@ -30,22 +31,25 @@ rsa_cert_file=/etc/ssl/certs/ssl-cert-snakeoil.pem
 rsa_private_key_file=/etc/ssl/private/ssl-cert-snakeoil.key
 ssl_enable=NO
 
-# Junior -1
+# Junior
 user_sub_token=$USER
 chroot_local_user=YES
 chroot_list_enable=YES
 
-# Junior - 2
+# (default follows)
 chroot_list_file=/etc/vsftpd.chroot_list
 local_root=/home/$USER/ftp
 ls_recurse_enable=YES
+# para puxar a config de lรก
+user_config_dir=/etc/vsftpd_user_conf
 
-# Junior - 3
 userlist_enable=YES
 userlist_file=/etc/vsftpd.user_list
 userlist_deny=NO
 pasv_min_port=40000
 pasv_max_port=50000
+
+```
 
 4. Ajustar o Firewall (ufw)
 
