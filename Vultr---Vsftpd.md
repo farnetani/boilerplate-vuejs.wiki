@@ -291,3 +291,8 @@ Comando para sair = bye (enter)
 12. Restartar o serviço
 sudo systemctl restart vsftpd
 
+### PARA LIBERAR uma pasta para escrita
+cd /home/cliente_00001
+mkdir upload
+chown cliente_00001:ftp upload
+chmod a+w upload
